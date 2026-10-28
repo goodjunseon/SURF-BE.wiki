@@ -167,7 +167,7 @@ save(newRefresh);
 
 <img width="456" height="458" alt="image" src="https://github.com/user-attachments/assets/0859a574-10d7-47d7-95b8-642355e17602" />
 
-<img width="912" height="918" alt="image" src="https://github.com/user-attachments/assets/987b09f5-ddcc-42b3-8c14-d8950df51b25" />
+<img width="456" height="459" alt="image" src="https://github.com/user-attachments/assets/987b09f5-ddcc-42b3-8c14-d8950df51b25" />
 
 
 ---
