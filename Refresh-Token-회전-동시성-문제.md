@@ -163,7 +163,11 @@ save(newRefresh);
 
 한 요청씩 실행하면 자연스럽다. 하지만 조회한 값이 삭제할 때까지 그대로 유지된다는 보장이 없다.
 
-하지만, 두 요청이 같은 T0를 가지고 들어온다면? 얘기가 달라진다.
+<img width="456" height="458" alt="image" src="https://github.com/user-attachments/assets/2d8e18be-256b-47ff-8bb8-70d728a2509b" />
+
+<img width="456" height="458" alt="image" src="https://github.com/user-attachments/assets/0859a574-10d7-47d7-95b8-642355e17602" />
+
+<img width="912" height="918" alt="image" src="https://github.com/user-attachments/assets/987b09f5-ddcc-42b3-8c14-d8950df51b25" />
 
 
 ---
